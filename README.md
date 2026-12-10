@@ -75,3 +75,7 @@ python src/check_workbook.py     # needs LibreOffice; checks errors and PSC figu
 ```
 
 The workbook is set to recalculate fully when opened in Excel.
+
+---
+
+Evin Toheriri · Data Science student (minors in AI and Māori Studies), Victoria University of Wellington · [LinkedIn](https://www.linkedin.com/in/evin-toheriri-3709573a8/)
