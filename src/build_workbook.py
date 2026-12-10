@@ -584,6 +584,13 @@ for i, (k, v) in enumerate(rows, start=4):
     if v.startswith("http"):
         about[f"B{i}"].hyperlink = v
         about[f"B{i}"].font = Font(color="0563C1", underline="single")
+credit_row = 4 + len(rows) + 1
+about[f"A{credit_row}"] = "Author"
+about[f"A{credit_row}"].font = Font(bold=True, color=TEAL)
+about[f"B{credit_row}"] = ("Evin Toheriri · Data Science student (minors in AI and Māori Studies), "
+                           "Victoria University of Wellington · LinkedIn")
+about[f"B{credit_row}"].hyperlink = "https://www.linkedin.com/in/evin-toheriri-3709573a8/"
+about[f"B{credit_row}"].font = Font(color="0563C1", underline="single")
 widths(about, {"A": 24, "B": 110})
 
 for ws in wb.worksheets:
