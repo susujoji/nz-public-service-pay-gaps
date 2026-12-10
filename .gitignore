@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Excel and LibreOffice lock and temp files
+~$*.xlsx
+.~lock.*#
+
+# OS
+.DS_Store
+Thumbs.db
